@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Full Width Area */
+.users-section {
+    width: 100%;
+    background: #cfcdcd;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Section Title */
+.section-header h3 {
+    font-size: 22px;
+}
+
+/* Table Container */
+.table-wrapper {
+    width: 100%;
+    display: block;
+}
+
+/* Table Styling */
+.users-table {
+    width: 100%;
+    margin: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border-collapse: separate;
+}
+
+/* Table Header */
+.users-table thead tr {
+    background: #cad7ecd1;
+    color: rgb(38, 35, 35);
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
+/* Alternate Row Colors */
+.users-table tbody tr:nth-child(odd) {
+    background-color: #f7fbff;
+}
+
+.users-table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+/* Hover Effect */
+.users-table tbody tr:hover {
+    background: #d9ecff;
+    transition: 0.2s;
+}
+
+/* Cell Padding */
+.table td,
+.table th {
+    padding: 12px 14px !important;
+    vertical-align: middle;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-danger,
+.btn-success {
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.users-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Add User Button */
+#btnAdd {
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+/* Loader Animation Centering */
+#usersLoader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
